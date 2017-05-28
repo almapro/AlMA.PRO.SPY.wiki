@@ -8,7 +8,7 @@ This TCP connection is very easy to use and it's very helpful.
 To start an APSSH TCP connection, you just have to type `be apssh` and hit ENTER/RETURN. A prompt will appear saying `enter username`. Once entered another one will appear saying `enter password`. If correct you're in, otherwise, CrackOff =P  
 You can **pre-login** with this TCP connection. Before the connection opens, send it `three lines`:  
 `be apssh`  
-'Username`  
+`Username`  
 `Password`  
 Once logged in, type `help`, `h` or `?` to get help.  
 # Be Shell
