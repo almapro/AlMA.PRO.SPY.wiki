@@ -13,6 +13,9 @@ Simply you download the source code, set your settings, compile it and hack the 
 
 You'll need to know which settings are yours. [Visit this wiki page](https://github.com/almapro/AlMA.PRO.SPY/wiki/How-to-set-settings)
 
+# Commands
+There are many commands and they're common across connections. Check [APSSH](https://github.com/almapro/AlMA.PRO.SPY/wiki/APSSH-Commands), [IRC](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Commands) and [C&C server](https://github.com/almapro/AlMA.PRO.SPY/wiki/Server-Commands).
+
 # How to remove it
 
 ### We've had this question before!
@@ -36,6 +39,3 @@ Now click on `Task Scheduler Library` and wait for few seconds and then delete t
 5. Once connected click on it from the CPanel and choose the tab `CCC` in the *Live Control* and click **Delete bot!**.  
 6. Terminate the process running the bot and run it again.  
 You should see it removing itself automatically.
-
-# Commands
-There are many commands and they're common across connections. Check [APSSH](https://github.com/almapro/AlMA.PRO.SPY/wiki/APSSH-Commands), [IRC](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Commands) and [C&C server](https://github.com/almapro/AlMA.PRO.SPY/wiki/Server-Commands).
