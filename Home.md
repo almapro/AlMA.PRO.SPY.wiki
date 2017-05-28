@@ -3,7 +3,7 @@ Welcome to the AlMA.PRO.SPY wiki!
 # What is it?
 
 *AlMA.PRO.SPY* is an open-source botnet developed by [A.R.M-Y H4CK3RZ](https://fb.com/A.R.M.Libya.Official).
-This botnet is capable of alot of things. [Check functions](https://github.com/almapro/AlMA.PRO.SPY/wiki/functions)
+This botnet is capable of alot of things. [Check functions](https://github.com/almapro/AlMA.PRO.SPY/wiki/Functions)
 
 # How to use it
 
@@ -36,4 +36,4 @@ Now click on `Task Scheduler Library` and wait for few seconds and then delete t
 You should see it removing itself automatically.
 
 # Commands
-There are many commands and they're common across connections. Check [APSSH](https://github.com/almapro/AlMA.PRO.SPY/wiki/APSSHCommands), [IRC](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRCCommands) and [C&C server](https://github.com/almapro/AlMA.PRO.SPY/wiki/ServerCommands).
+There are many commands and they're common across connections. Check [APSSH](https://github.com/almapro/AlMA.PRO.SPY/wiki/APSSH-Commands), [IRC](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Commands) and [C&C server](https://github.com/almapro/AlMA.PRO.SPY/wiki/Server-Commands).
