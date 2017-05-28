@@ -13,7 +13,7 @@ If you're using **TOR** and connecting to a website that you don't own, the webs
 And with the help of `JavaScript`, the website can know who are *YOU* !_!  
 To avoid this, we recommend setting up a [Hidden Service](https://www.torproject.org/docs/tor-hidden-service)  
 Then navigate to the `Hidden Service` folder and get your host from `hostname` file. And then use it with this awesome botnet.  
-We recommend that you [check this](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#torfiles).  
+We recommend that you [check this](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#tor-files).  
 
 # Problems
 
