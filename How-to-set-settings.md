@@ -7,7 +7,7 @@ The following settings need changing, wither or not you're using **TOR**:
 4. keysfile: Replace the part where it says `AlMA.PRO.SPY.keys` with anything or leave as it is. In case you're using a different `KeyLogger`, leave it as it is.  
 5. configfile: Replace the part where it says `AlMA.PRO.SPY.dat` with anything or leave as it is.  
 6. imapserver: The IMAP server which the bot should look for the settings in case the `C&C server` is down.  
-7. imapport: The IMAP service port (143 or 993). In case you're using none of the default ports, please *DO NOT* use `SSL`.  
+7. imapport: The IMAP service port (143 or 993). In case you're using none of the default ports, please **DO NOT** use `SSL`.  
 8. imapuser: IMAP username to login with.  
 9. imappass: IMAP password.  
 10. imapmaster: An Email to search for and fetch settings of mails received (last mail only).  
