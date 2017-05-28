@@ -37,4 +37,15 @@ Using this file is easy, and yet complicated. When an update is released, you'll
 To change this one you only have to open the `version.txt` file with any text editor, find the version updated and set the update version (and you might need to change the URL if you need to).  
 [Ex: 0.3 - VB|http(s)://host/alma.pro.spy/extras/Updated.exe ==> becomes 0.4 - VB|http(s)://host/alma.pro.spy/extras/Updated.exe]  
 2. You'll need to update the EXE file in the pointed URL. If you keep the older version one, it'll keep updating forever.  
-This can be set to your host on **TOR**.  
+This can be set to your host on **TOR**.
+# Extras
+Those files are not literally extras! They are files the botnet uses to accomplish some tasks.  
+These files are more like add-ons, they do functions that the bot basically doesn't.  
+Here's what they are and what they do:  
+1. `cc.png`: This is CommandCam. And open-source Web-Cam capturing program ([here](https://batchloaf.wordpress.com/commandcam/)).  
+2. `kl.png`: This is a keylogger that doesn't connect to the internet (FUD technique). It only logs keys in a file in the current working directory.  
+3. `nircmd`: This is screen-shot taker ([here](www.nirsoft.net/utils/nircmd.html)).  
+4. `rcmd.png`: This is a remote CMD. No internet connection makes it **FUD**, but recently some `AV` detected it as a malaware for some reason! We'll **FUD** it again.  
+5. `wfmf.png`: Now this one is really extras, and yet needed. Wait For My Files.  
+This program waits for a specific `hard drive` or `USB` to connect and steals files from that you tell it to steal, and the just shutdown.  
+We find this useful when the victim keeps important, yet secret, data on an external `hard drive`. Here comes this program to wait for them even when **offline**, and saves them in the current working directory.  
