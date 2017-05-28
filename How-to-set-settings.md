@@ -22,7 +22,7 @@ The following settings need changing, wither or not you're using **TOR**:
 18. IRCB: A nickname for the IRC bot that'll receive report tag and respond to them. [Check IRC bot](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Bot)  
 19. IRCCH: IRC channel.
 20. IRCOnTor: Wither or not IRC is on **TOR**. (NOT RECOMMENDED TO BE TRUE! [Check TOR problems](https://github.com/almapro/AlMA.PRO.SPY/wiki/TOR-Connection#problems))  
-21. Light: Wither or not the bot should be a light version. [Check Bot's versions](https://github.com/almaproAlMA.PRO.SPY/wiki/bots-versions)  
+21. Light: Wither or not the bot should be a light version. [Check Bot's versions](https://github.com/almapro/AlMA.PRO.SPY/wiki/Bot's-versions)  
 22. KeyLogDef: Wither or not `KeyLogger` will start with the bot's startup. (Keep it False/0 for now! [Check this :(](https://github.com/almapro/AlMA.PRO.SPY/wiki/Current-Problems#extras) )  
 # Tor Settings
 If your server is on **TOR**, you should only change the following:  
