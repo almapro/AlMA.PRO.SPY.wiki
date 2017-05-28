@@ -3,7 +3,7 @@ You copy/move the content of `PHP` folder to the root of the `HTTP` service and 
 # Must change ones
 1. **connect.php** file: You only have to edit the `password` variable to set your own and **MD5** it, then set it in the bot and compile.  
 2. **config.php** file: You'll need to change the following:  
-- `dbhost`: This is the host for the **MySQL** service.  
+- `dbhost`: This is the host for **MySQL** service.  
 - `dbuser`: Database username.  
 - `dbpass`: Database password.  
 - `dbname`: Database name.  
