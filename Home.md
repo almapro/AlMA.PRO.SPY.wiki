@@ -22,7 +22,7 @@ In case you've set something wrong and tested it on your device noticing it won'
 1 - Make sure the bot's process is killed.  
 2 - Navigate to `HKEY_CURRENT_USER\Software\APS` with registry editor and delete it completely.  
 3 - A - Navigate to `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\RunOnce` with registry editor and delete the value with bot's id name (in case there is a one. otherwise, step 3 - B).  
-3 - B - Open up `start menu` and search for *sch* (if using English) or run `C:\Windows\system32\taskschd.msc` from the run prompt (Win+R).  
+3 - B - Open up *start menu* and search for `sch` (if using English) or run `C:\Windows\system32\taskschd.msc` from the run prompt (Win+R).  
 Now click on `Task Scheduler Library` and wait for few seconds and then delete the task with the bot's id as name.  
 4 - Erase the executable from your device and you're fresh as fish.  
 * Compile another version with the right settings and run it:  
