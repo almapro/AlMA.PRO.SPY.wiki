@@ -20,9 +20,9 @@ The following settings need changing, wither or not you're using **TOR**:
 17. IRCM: A nickname the has control over bots, plus special commands. [Check IRC MasterNick Commands](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRCC-ommands#masternickcommands)  
 18. IRCB: A nickname for the IRC bot that'll receive report tag and respond to them. [Check IRC bot](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Bot)  
 19. IRCCH: IRC channel.
-20. IRCOnTor: Wither or not IRC is on **TOR**. (NOT RECOMMENDED TO BE TRUE!)  
+20. IRCOnTor: Wither or not IRC is on **TOR**. (NOT RECOMMENDED TO BE TRUE! [Check TOR problems](https://github.com/almapro/AlMA.PRO.SPY/wiki/TOR-Connection#problems))  
 21. Light: Wither or not the bot should be a light version. [Check Bot's versions](https://github.com/almaproAlMA.PRO.SPY/wiki/botsversions)  
-22. KeyLogDef: Wither or not `KeyLogger` will start with the bot's startup. (Keep it False/0 for now! [Check this :(](https://github.com/almapro/AlMA.PRO.SPY/wiki/Current-Problems) )  
+22. KeyLogDef: Wither or not `KeyLogger` will start with the bot's startup. (Keep it False/0 for now! [Check this :(](https://github.com/almapro/AlMA.PRO.SPY/wiki/Current-Problems#extras) )  
 # Tor Settings
 If your server is on **TOR**, you should only change the following:  
 1. Find and replace any `http://SITE` with your `http(s)://host.onion` server.  
