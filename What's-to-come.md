@@ -6,9 +6,11 @@ Here's a list:
 It'll be used in future releases, and you'll see it in action to understand more about it.  
 3. 1994Controller: This one is using the `port` 1994 to be a local (or public) controller that supports HTTP(S) requests.  
 It has a username and password and will include `SSL` Encryption with **TWO** certificates, one for the sent packets and one for the received.  
-4. SSLEVRYWHR: Implement `SSL` in everywhere with every connection. This will help you be FUD with your connections.  
 # IRC bot
 Here's what to come for **IRC bot**:  
 1. Build it =P
 2. More report tags.  
 3. The ability to use [ngrok](https://ngrok.com/) to give direct links for the reporter bot to upload logs or download missing files.  
+# TCP connections
+Those are not many, namely `one`.  
+Implement `SSL` in everywhere with every connection. This will help you be FUD with your connections.  
