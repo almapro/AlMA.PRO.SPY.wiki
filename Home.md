@@ -19,20 +19,20 @@ You'll need to know which settings are yours. [Visit this wiki page](https://git
 In case you've set something wrong and tested it on your device noticing it won't connect to C&C server, you have two solutions:
 
 * Erase it manually:  
-1 - Make sure the bot's process is killed.  
-2 - Navigate to `HKEY_CURRENT_USER\Software\APS` with registry editor and delete it completely.  
-3 - A - Navigate to `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\RunOnce` with registry editor and delete the value with bot's id name (in case there is a one. otherwise, step 3 - B).  
-3 - B - Open up *start menu* and search for `sch` (if using English) or run `C:\Windows\system32\taskschd.msc` from the run prompt (Win+R).  
+1. Make sure the bot's process is killed.  
+2. Navigate to `HKEY_CURRENT_USER\Software\APS` with registry editor and delete it completely.  
+3. A - Navigate to `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\RunOnce` with registry editor and delete the value with bot's id name (in case there is a one. otherwise, step 3. B).  
+3. B - Open up *start menu* and search for `sch` (if using English) or run `C:\Windows\system32\taskschd.msc` from the run prompt (Win+R).  
 Now click on `Task Scheduler Library` and wait for few seconds and then delete the task with the bot's id as name.  
-4 - Erase the executable from your device and you're fresh as fish.  
+4. Erase the executable from your device and you're fresh as fish.  
 * Compile another version with the right settings and run it:  
-1 - Make sure the bot's process is killed.  
-2 - A - Set the settings to your local IP and run the CPanel on it (No need for internet).  
-2 - B - Set the settings to your server.  
-3 - **Run it in an empty folder** (the step 5 will make the bot erase every file in the directory).  
-4 - Wait for the bot to connect.  
-5 - Once connected click on it from the CPanel and choose the tab `CCC` in the *Live Control* and click **Delete bot!**.  
-6 - Terminate the process running the bot and run it again.  
+1. Make sure the bot's process is killed.  
+2. A - Set the settings to your local IP and run the CPanel on it (No need for internet).  
+2. B - Set the settings to your server.  
+3. **Run it in an empty folder** (the step 5 will make the bot erase every file in the directory).  
+4. Wait for the bot to connect.  
+5. Once connected click on it from the CPanel and choose the tab `CCC` in the *Live Control* and click **Delete bot!**.  
+6. Terminate the process running the bot and run it again.  
 You should see it removing itself automatically.
 
 # Commands
