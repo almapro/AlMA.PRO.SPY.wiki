@@ -1,7 +1,7 @@
 # *Functions*:
 
 The bot has alot of those good once, plus those very normal.
-We're going to give their codes and a brief of how they work:
+We're going to give a brief of how they work:
 
 [RegHide](https://github.com/almapro/AlMA.PRO.SPY/wiki/functions#RegHide)
 
