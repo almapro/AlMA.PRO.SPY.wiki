@@ -2,7 +2,7 @@ Welcome to the AlMA.PRO.SPY wiki!
 
 # What is it?
 
-*AlMA.PRO.SPY* is an open-source botnet developed by [A.R.M-Y H4CK3RZ](https://fb.com/A.R.M.Libya.Official).
+**AlMA.PRO.SPY** is an open-source botnet developed by [A.R.M-Y H4CK3RZ](https://fb.com/A.R.M.Libya.Official).
 This botnet is capable of alot of things. [Check functions](https://github.com/almapro/AlMA.PRO.SPY/wiki/Functions)
 
 # How to use it
