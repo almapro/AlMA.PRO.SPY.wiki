@@ -1,7 +1,7 @@
 There are many settings to set, depending on your server and IRC.  
 # Common Settings
 The following settings need changing, wither or not you're using **TOR**:  
-1 - password: This is a *MD5* version of the `password` variable in `connect.php` file.  
+1 - password: This is a **MD5** version of the `password` variable in `connect.php` file.  
 2 - botname: This is useful if hacking with different purposes. This will be the name of each bot connects to you.  
 3 - logfile: Replace the part where it says `AlMA.PRO.SPY.log` with anything or leave as it is.  
 4 - keysfile: Replace the part where it says `AlMA.PRO.SPY.keys` with anything or leave as it is. In case you're using a different `KeyLogger`, leave it as it is.  
