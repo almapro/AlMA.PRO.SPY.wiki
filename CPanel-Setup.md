@@ -19,7 +19,7 @@ We don't recommend setting this to `False` even when using `user-agent` strict.
 4. `cookiename`: This variable is set for the cookie name that the browser uses to identify you to the `CPanel`. You're free to change this one, but not to empty :|  
 5. `cookietimeout`: This variable is by default set to `3 days` (86400 * 3). To adjust timeout, just change (3) to how many days you'd like to stay logged-in. We only recommend **adjusting**!  
 # Other files
-The **CPanel** is not only `PHP` files, it contains [tor files](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#tor-files) and [extras](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#extras).  
+The **CPanel** is not only `PHP` files, it contains [tor files](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#tor-files), [version file](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#version-file) and [extras](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#extras).  
 # Tor files
 Tor files are files to be uploaded on some not-on-tor website for the bot to download files from, therefor to connect to **TOR**.  
 Those are only useful when setting the **onTor** to `True/1`.  
@@ -36,3 +36,5 @@ Using this file is easy, and yet complicated. When an update is released, you'll
 1. The version of the type updated: This file has a list of all released versions. If a bot is connected, the `connect.php` file checks if the bot's version is out-dated one. Therefor sends it an update command with the updated version.  
 To change this one you only have to open the `version.txt` file with any text editor, find the version updated and set the update version (and you might need to change the URL if you need to).  
 [Ex: 0.3 - VB|http(s)://host/alma.pro.spy/extras/Updated.exe ==> becomes 0.4 - VB|http(s)://host/alma.pro.spy/extras/Updated.exe]  
+2. You'll need to update the EXE file in the pointed URL. If you keep the older version one, it'll keep updating forever.  
+This can be set to your host on **TOR**.  
