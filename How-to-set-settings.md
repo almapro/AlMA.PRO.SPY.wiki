@@ -18,7 +18,7 @@ The following settings need changing, wither or not you're using **TOR**:
 14. IRCS: An IRC server for the bots to connect to and receive live commands from there. [Check IRC Commands wiki](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Commands)  
 15. IRCP: IRC service port.  
 16. IRCSSL: Wither or not the IRC is SSL (port can't tell).  
-17. IRCM: A nickname the has control over bots, plus special commands. [Check IRC MasterNick Commands](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRCC-ommands#masternickcommands)  
+17. IRCM: A nickname the has control over bots, plus special commands. [Check IRC MasterNick Commands](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRCC-ommands#master-nick-commands)  
 18. IRCB: A nickname for the IRC bot that'll receive report tag and respond to them. [Check IRC bot](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Bot)  
 19. IRCCH: IRC channel.
 20. IRCOnTor: Wither or not IRC is on **TOR**. (NOT RECOMMENDED TO BE TRUE! [Check TOR problems](https://github.com/almapro/AlMA.PRO.SPY/wiki/TOR-Connection#problems))  
