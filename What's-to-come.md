@@ -1,4 +1,4 @@
-This list is more of codes in the writing part of it's life than just random ideas.  
+This list is more of codes in the writing part of their life than just random ideas.  
 # General
 Here's a list:  
 1. DIA: Detect Important Activity: This function will be started in another thread to monitor all activities of the victims. If an important activity is ongoing (for example some login page), the bot will automatically detect that and capture as much information as possible.  
