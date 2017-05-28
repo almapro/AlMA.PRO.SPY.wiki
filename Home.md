@@ -11,7 +11,7 @@ Simply you download the source code, set your settings, compile it and hack the 
 
 # How to set settings
 
-You'll need to know which settings are yours. [Visit this wiki page](https://github.com/almapro/AlMA.PRO.SPY/wiki/howtosetsettings)
+You'll need to know which settings are yours. [Visit this wiki page](https://github.com/almapro/AlMA.PRO.SPY/wiki/How-to-set-settings)
 
 # How to remove it
 
