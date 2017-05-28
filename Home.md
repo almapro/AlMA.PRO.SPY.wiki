@@ -35,3 +35,5 @@ Now click on `Task Scheduler Library` and wait for few seconds and then delete t
 6 - Terminate the process running the bot and run it again.  
 You should see it removing itself automatically.
 
+# Commands
+There are many commands and they're common across connections. Check [APSSH](https://github.com/almapro/AlMA.PRO.SPY/wiki/APSSHCommands), [IRC](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRCCommands) and [C&C server](https://github.com/almapro/AlMA.PRO.SPY/wiki/ServerCommands).
