@@ -13,4 +13,4 @@ Later with the releases we'll sort that out.
 # Windows TOR
 Check this [wiki](https://github.com/almapro/AlMA.PRO.SPY/wiki/TOR-Connection#problems).
 # Windows TCP
-Currently we haven't noticed any, report any if you've seen ones.
+Currently we haven't noticed any, report if you see one.
