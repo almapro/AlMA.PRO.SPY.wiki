@@ -28,7 +28,7 @@ If your server is on **TOR**, you should only change the following:
 1. Find and replace any `http://SITE` with your `http(s)://host.onion` server.  
 2. Set `onTor` to True/1.  
 3. Set `TorProxies` to a text file (with any extension) containing `TOR proxies` that can reach your server on **TOR** (not yet used). [Check TOR connection problems](https://github.com/almapro/AlMA.PRO.SPY/wiki/TOR-Connection#problems)  
-4. Set `TorFiles` to the directory containing `TOR-part-*.rar` files (directory listing is not needed). DO NOT USE A *TOR* HOST FOR THOSE. [Check CPanel setup](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#torfiles)  
+4. Set `TorFiles` to the directory containing `TOR-part-*.rar` files (directory listing is not needed). DO NOT USE A **TOR** HOST FOR THOSE. [Check CPanel setup](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#torfiles)  
 5. Set `Unrar` to a URL from where to get the `Unrar` executable. DO NOT USE A *TOR* HOST FOR THOSE.
 6. Set `Unrar3dll` to a URL from where to get the `Unrar3dll` dll.   DO NOT USE A *TOR* HOST FOR THOSE.
 # Non-Tor Settings
