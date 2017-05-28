@@ -26,11 +26,12 @@ In case you've set something wrong and tested it on your device noticing it won'
 Now click on `Task Scheduler Library` and wait for few seconds and then delete the task with the bot's id as name.  
 4 - Erase the executable from your device and you're fresh as fish.  
 * Compile another version with the right settings and run it:  
-1 - A - Set the settings to your local IP and run the CPanel on it (No need for internet).  
-1 - B - Set the settings to your server.  
-2 - **Run it in an empty folder** (the step 5 will make the bot erase every file in the directory).  
-3 - Wait for the bot to connect.  
-4 - Once connected click on it from the CPanel and choose the tab `CCC` in the *Live Control* and click **Delete bot!**.  
-5 - Terminate the process running the bot and run it again.  
+1 - Make sure the bot's process is killed.  
+2 - A - Set the settings to your local IP and run the CPanel on it (No need for internet).  
+2 - B - Set the settings to your server.  
+3 - **Run it in an empty folder** (the step 5 will make the bot erase every file in the directory).  
+4 - Wait for the bot to connect.  
+5 - Once connected click on it from the CPanel and choose the tab `CCC` in the *Live Control* and click **Delete bot!**.  
+6 - Terminate the process running the bot and run it again.  
 You should see it removing itself automatically.
 
