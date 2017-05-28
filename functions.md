@@ -1,4 +1,4 @@
-# *Functions*:
+# **Functions**:
 
 The bot has alot of those good once, plus those very normal.
 We're going to give a brief of how they work:  
