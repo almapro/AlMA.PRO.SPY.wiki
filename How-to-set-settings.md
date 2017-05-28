@@ -1,6 +1,7 @@
 There are many settings to set, depending on your server and IRC.  
 # Common Settings
 The following settings need changing, wither or not you're using **TOR**:  
+1. aps: Where **AlMA.PRO.SPY** is located on your server.  
 1. password: This is a **MD5** version of the `password` variable in `connect.php` file.  
 2. botname: This is useful if hacking with different purposes. This will be the name of each bot connects to you.  
 3. logfile: Replace the part where it says `AlMA.PRO.SPY.log` with anything or leave as it is.  
@@ -21,17 +22,25 @@ The following settings need changing, wither or not you're using **TOR**:
 18. IRCB: A nickname for the IRC bot that'll receive report tag and respond to them. [Check IRC bot](https://github.com/almapro/AlMA.PRO.SPY/wiki/IRC-Bot)  
 19. IRCCH: IRC channel.
 20. IRCOnTor: Wither or not IRC is on **TOR**. (NOT RECOMMENDED TO BE TRUE! [Check TOR problems](https://github.com/almapro/AlMA.PRO.SPY/wiki/TOR-Connection#problems))  
-21. Light: Wither or not the bot should be a light version. [Check Bot's versions](https://github.com/almaproAlMA.PRO.SPY/wiki/botsversions)  
+21. Light: Wither or not the bot should be a light version. [Check Bot's versions](https://github.com/almaproAlMA.PRO.SPY/wiki/bots-versions)  
 22. KeyLogDef: Wither or not `KeyLogger` will start with the bot's startup. (Keep it False/0 for now! [Check this :(](https://github.com/almapro/AlMA.PRO.SPY/wiki/Current-Problems#extras) )  
 # Tor Settings
 If your server is on **TOR**, you should only change the following:  
 1. Find and replace any `http://SITE` with your `http(s)://host.onion` server.  
 2. Set `onTor` to True/1.  
 3. Set `TorProxies` to a text file (with any extension) containing `TOR proxies` that can reach your server on **TOR** (not yet used). [Check TOR connection problems](https://github.com/almapro/AlMA.PRO.SPY/wiki/TOR-Connection#problems)  
-4. Set `TorFiles` to the directory containing `TOR-part-*.rar` files (directory listing is not needed). DO NOT USE A **TOR** HOST FOR THOSE. [Check CPanel setup](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#torfiles)  
+4. Set `TorFiles` to the directory containing `TOR-part-*.rar` files (directory listing is not needed). DO NOT USE A **TOR** HOST FOR THOSE. [Check CPanel setup](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#tor-files)  
 5. Set `Unrar` to a URL from where to get the `Unrar` executable. DO NOT USE A **TOR** HOST FOR THOSE.
 6. Set `Unrar3dll` to a URL from where to get the `Unrar3dll` dll.   DO NOT USE A **TOR** HOST FOR THOSE.
 # Non-Tor Settings
 1. Find and replace any `http://SITE` with your `http(s)://host` server.  
 2. Set `onTor` to False/0.  
-3. No more, enjoy.
+3. No more, enjoy.  
+# Never touch settings
+There are settings that changing them will lead to a dead end, no bots.  
+Here they are:  
+1. version: This little tiny one will cause the bot to connect with a version the CPanel does not have! So the CPanel sends the bot an update! The bot updates itself as the CPanel says, and if the CPanel update executable is the same as the one running, the bot will keep updating forever. [Check CPanel version file updating](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#version-file)  
+2. botid: This one is the **unique ID** of each bot, if you set it and compile the bot, all bots will have the same ID. What's next? No more than **ONE** bot.  
+3. torProxy: This variable is pointing the **polipo** http proxy port. If changed, the bot might not connect to the C&C server, even if the [TOR files](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#tor-files) are downloaded and fully functional!  
+# Note:
+Any other setting is used somewhere in the `code`, tampering with anyone will cause an immediate crash.
