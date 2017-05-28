@@ -47,5 +47,5 @@ Here's what they are and what they do:
 3. `nircmd`: This is screen-shot taker ([here](www.nirsoft.net/utils/nircmd.html)).  
 4. `rcmd.png`: This is a remote CMD. No internet connection makes it **FUD**, but recently some `AV` detected it as a malaware for some reason! We'll **FUD** it again.  
 5. `wfmf.png`: Now this one is really extras, and yet needed. Wait For My Files.  
-This program waits for a specific `hard drive` or `USB` to connect and steals files from that you tell it to steal, and the just shutdown.  
+This program waits for a specific `hard drive` or `USB` to connect, and then steal files from it which you tell it to steal, and then just shutdown.  
 We find this useful when the victim keeps important, yet secret, data on an external `hard drive`. Here comes this program to wait for them even when **offline**, and saves them in the current working directory.  
