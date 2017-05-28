@@ -17,7 +17,7 @@ Even though the CPanel has buttons on it for those (plus we've explained most of
 15. btcp: Bind TCP: A command to try and bind a `port` on the victim's device. Takes only port as parameter to try it publicaly or (-l) as the first parameter and the `port` as the second to try it locally. [Ex: btcp 55]/[Ex: btcp -l 55]  
 16. rtcp: Reverse TCP: Takes one parameter HOST|PORT. Notice we use (|) mark not (:). [Ex: rtcp somehost|55]  
 17. sl: SlowLoris: This is a DDoS attack for `Hyper Text Transfer Protocol` (HTTP(S)) services. Takes (-b) as the first parameter to work in the background, otherwise the bot will never connect back to use unless if you tell it over **IRC**.  
-18. co: CrackOff: A cracking function that cracks `Online` services. It works on SMTP(S), IMAP(S), FTP, SSH (Currently down [Check this](https://github.com/almapro/AlMA.PRO.SPY/wiki/Whats-to-come)), HTTP(S)[GET|POST]. Takes varies parameters count. Some services take host, port,username and password list, Others take more, hence, HTTP(S)[GET|POST]. It takes URL path and the request form if using `POST` method.  
+18. co: CrackOff: A cracking function that cracks `Online` services. It works on SMTP(S), IMAP(S), FTP, SSH (Currently down [Check this](https://github.com/almapro/AlMA.PRO.SPY/wiki/What's-to-come)), HTTP(S)[GET|POST]. Takes varies parameters count. Some services take host, port,username and password list, Others take more, hence, HTTP(S)[GET|POST]. It takes URL path and the request form if using `POST` method.  
 19. fman: File Manager: This one has alot of sub ones! There they are:  
 * ref: Refresh: Sends a fresh list of files and folders that are in the current working directory.  
 * cd: We all know what that is.  
