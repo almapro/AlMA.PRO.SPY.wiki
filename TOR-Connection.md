@@ -12,8 +12,8 @@ You run **TOR**, it connects to `The Onion Router` network, you appear as *NOT Y
 If you're using **TOR** and connecting to a website that you don't own, the website can tell that you're *NOT YOU*.  
 And with the help of `JavaScript`, the website can know who are *YOU* !_!  
 To avoid this, we recommend setting up a [Hidden Service](https://www.torproject.org/docs/tor-hidden-service)  
-The navigate to the `Hidden Service` folder and get your host from `hostname` file. And then use it with this awesome botnet.  
-We recommend that you [Check this](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#torfiles).  
+Then navigate to the `Hidden Service` folder and get your host from `hostname` file. And then use it with this awesome botnet.  
+We recommend that you [check this](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#torfiles).  
 
 # Problems
 
