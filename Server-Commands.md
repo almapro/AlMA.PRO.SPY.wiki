@@ -3,7 +3,7 @@ Even though the CPanel has buttons on it for those (plus we've explained most of
 1. DSS: Desktop Screen-Shot: This one needs no explanation.  
 2. goodbye: Obviously tells the bot to breakup with you :')  
 3. wcs: Web-Cam Snap.  
-4. logins: Sends all login found in all four browsers (Chrome, Firefox, Safari and Opera).  
+4. logins: Sends all logins found in all four browsers (Chrome, Firefox, Safari and Opera).  
 5. idle: How long has the user been idle?  
 6. enlogger: Enable KeyLogger.  
 7. dislogger: Disable KeyLogger.  
