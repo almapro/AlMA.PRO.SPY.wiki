@@ -28,7 +28,7 @@ Now click on `Task Scheduler Library` and wait for few seconds and then delete t
 * Compile another version with the right settings and run it:  
 1 - A - Set the settings to your local IP and run the CPanel on it (No need for internet).  
 1 - B - Set the settings to your server.  
-2 - Run it in an empty folder (*the step 5 will make the bot erase every file in the directory*).  
+2 - Run it in an empty folder ( *the step 5 will make the bot erase every file in the directory* ).  
 3 - Wait for the bot to connect.  
 4 - Once connected click on it from the CPanel and choose the tab `CCC` in the *Live Control* and click **Delete bot!**.  
 5 - Terminate the process running the bot and run it again.  
