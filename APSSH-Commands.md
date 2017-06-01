@@ -33,5 +33,5 @@ It takes a trick and a content:
 5 - FakeWebsitePage.  
 6 - FakeBrowserUpdate.  
 Content: A string that will be included in the trick.  
-27. download  - Downloads a file from URL.  
+27. download  - Download a file from URL.  
 28. upload - Upload a file to the C&C server.
