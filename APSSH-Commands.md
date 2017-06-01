@@ -33,6 +33,5 @@ It takes a trick and a content:
 5 - FakeWebsitePage.  
 6 - FakeBrowserUpdate.  
 Content: A string that will be included in the trick.  
-27. download  - Downloads a file from bot's machine to you (Takes no arguments [Interactive])  
-28. upload - Uploads a file from you to bot's machine (Takes no arguments [Interactive])  
-**NOTE** Both commands above (download/upload) have HTTP file transfer and TCP file transfer. So be very precise when choosing your method.
+27. download  - Downloads a file from URL.  
+28. upload - Upload a file to the C&C server.
