@@ -34,4 +34,12 @@ It takes a trick and a content:
 6 - FakeBrowserUpdate.  
 Content: A string that will be included in the trick.  
 27. download  - Download a file from URL.  
-28. upload - Upload a file to the C&C server.
+28. upload - Upload a file to the C&C server.  
+29. cts - Connect to server.  
+30. wcs - WebCams' Snaps  
+31. wcc - WebCams Check.  
+32. hf - Has a Flash? (Android only)  
+33. gcn - Get Cell Number. (Android only)  
+34. gcp - Get Cell Provider. (Android only)  
+35. glnl - Get Longitude aNd latitude. (Android only)  
+36. contacts/cntcs/cons - Get Contacts list. (Careful! All details found are included [Expect a flood!]) (Android only)  
