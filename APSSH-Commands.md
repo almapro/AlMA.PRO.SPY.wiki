@@ -43,3 +43,7 @@ Content: A string that will be included in the trick.
 34. gcp - Get Cell Provider. (Android only)  
 35. glnl - Get Longitude aNd latitude. (Android only)  
 36. contacts/cntcs/cons - Get Contacts list. (Careful! All details found are included [Expect a flood!]) (Android only)  
+37. hli - Hide Launcher Icon. (Android only)  
+38. sli - Show Launcher Icon. (Android only)  
+39. imei - Print IMEI number. (Android only)  
+40. logins/accounts - Print all found logins and accounts. (Android only)  
