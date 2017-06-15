@@ -36,14 +36,27 @@ Content: A string that will be included in the trick.
 27. download  - Download a file from URL.  
 28. upload - Upload a file to the C&C server.  
 29. cts - Connect to server.  
+30. dss - Screen shot.  
 30. wcs - WebCams' Snaps  
 31. wcc - WebCams Check.  
 32. hf - Has a Flash? (Android only)  
 33. gcn - Get Cell Number. (Android only)  
 34. gcp - Get Cell Provider. (Android only)  
-35. glnl - Get Longitude aNd latitude. (Android only)  
+35. glnl - Get Longitude aNd Latitude. (Android only)  
 36. contacts/cntcs/cons - Get Contacts list. (Careful! All details found are included [Expect a flood!]) (Android only)  
 37. hli - Hide Launcher Icon. (Android only)  
 38. sli - Show Launcher Icon. (Android only)  
 39. imei - Print IMEI number. (Android only)  
 40. logins/accounts - Print all found logins and accounts. (Android only)  
+41. gcl - Get Calls log. (Android only)  
+42. gml - Get SMS logs. (Android only)  
+43. apps - Get Installed Apps. (Android only)  
+44. call - Call a number [Takes the number as an argument]. (Android only)  
+45. ussd - Run a USSD code [Takes the USSD code as an argument]. (Android only)  
+46. sms - Send a message (Takes no argument [Interactive]). (Android only)  
+47. vol - Change volume (Take one of three u,d,m [Up,Down,Mute]). (Android only)  
+48. lock/unlock - Lock or Unlock the device (Requires Device Admin). (Android only)  
+49. wipe - Wipe data (Be responsible!) (Requires Device Admin). (Android only)  
+50. reboot - Reboot the device (Requires Device Admin). (Android only)  
+51. camera/cam - Disable/Enable the camera (Takes 0/d for Disable - 1/e for Enable) (Requires Device Admin). (Android only)  
+52. password/pass - Set a new password for the device (Requires Device Admin). (Android only)  
