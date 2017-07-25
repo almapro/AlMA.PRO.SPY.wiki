@@ -5,8 +5,8 @@ Here's a list:
 2. **DPT**: Detect Person's Type: Now this is one of the finest. This one will tell you which kind of a user you're dealing with. Therefor, you'll know your way around.  
 It'll be used in future releases, and you'll see it in action to understand more about it.  
 3. **1994Controller**: This one is using the `port` 1994 to be a local (or public) controller that supports HTTP(S) requests.  
-4. **Brutal Kangaroo**: The so well known **CIA** hacking tool, but more of the functions only.  
 It has a username and password and will include `SSL` Encryption with **TWO** certificates, one for the sent packets and one for the received.  
+4. **Brutal Kangaroo**: The so well known **CIA** hacking tool, but more of the functions only.  
 # IRC bot
 Here's what to come for **IRC bot**:  
 1. Build it =P
