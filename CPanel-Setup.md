@@ -42,7 +42,7 @@ This can be set to your host on **TOR**.
 Those files are not literally extras! They are files the botnet uses to accomplish some tasks.  
 These files are more like add-ons, they do functions that the bot basically doesn't.  
 Here's what they are and what they do:  
-1. `cc.png`: This is CommandCam. And open-source Web-Cam capturing program ([here](https://batchloaf.wordpress.com/commandcam/)).  
+1. `cc.png`: This is CommandCam. An open-source Web-Cam capturing program ([here](https://batchloaf.wordpress.com/commandcam/)).  
 2. `kl.png`: This is a keylogger that doesn't connect to the internet (FUD technique). It only logs keys in a file in the current working directory.  
 3. `nircmd`: This is screen-shot taker ([here](http://www.nirsoft.net/utils/nircmd.html)).  
 4. `rcmd.png`: This is a remote CMD. No internet connection makes it **FUD**, but recently some `AV` detected it as a malaware for some reason! We'll **FUD** it again.  
