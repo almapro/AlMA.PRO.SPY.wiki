@@ -14,4 +14,4 @@ Here's what to come for **IRC bot**:
 3. The ability to use [ngrok](https://ngrok.com/) to give direct links for the reporter bot to upload logs or download missing files.  
 # TCP connections
 Those are not many, namely `one`.  
-Implement `SSL` **everywhere** with **every connection*. This helps you secure yourself.  
+Implement `SSL` **everywhere** with **every connection**. This helps you secure yourself.  
