@@ -5,12 +5,12 @@ There are `two` main commands to do this, [**rtcp**](https://github.com/almapro/
 This TCP Connection is made for TCP file transfer and TCP services cracking.  
 # Be APSSH
 This TCP connection is very easy to use and it's very helpful.  
-To start an APSSH TCP connection, you just have to type `be apssh` and hit ENTER/RETURN. A prompt will appear saying `enter username`. Once entered another one will appear saying `enter password`. If correct you're in, otherwise, CrackOff =P  
+To start an [APSSH](https://github.com/almapro/AlMA.PRO.SPY/wiki/functions#apssh) TCP connection, you just have to type `be apssh` and hit ENTER/RETURN. A prompt will appear saying `enter username`. Once entered another one will appear saying `enter password`. If correct you're in, otherwise, CrackOff =P  
 You can **pre-login** with this TCP connection. Before the connection opens, send it `three lines`:  
 `be apssh`  
 `Username`  
 `Password`  
 Once logged in, type `help`, `h` or `?` to get help.  
 # Be Shell
-This one is very common. Judging by name, it's a shell connection.  
+This one is very common. Judging by name, it's a [shell](https://github.com/almapro/AlMA.PRO.SPY/wiki/functions#tcp_shell) connection.  
 Just open a TCP connection and type `be shell` then hit ENTER/RETURN.
