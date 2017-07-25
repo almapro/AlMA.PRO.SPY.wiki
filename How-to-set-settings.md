@@ -1,6 +1,7 @@
 There are many settings to set, depending on your server and IRC.  
 # Common Settings
 The following settings need changing, wither or not you're using **TOR**:  
+1. DedicatedName: Name after first run.(Windows only)  
 1. aps: Where **AlMA.PRO.SPY** is located on your server.  
 1. password: This is a **MD5** version of the `password` variable in `connect.php` file.  
 2. botname: This is useful if hacking with different purposes. This will be the name of each bot connects to you.  
@@ -36,11 +37,12 @@ If your server is on **TOR**, you should only change the following:
 1. Find and replace any `http://SITE` with your `http(s)://host` server.  
 2. Set `onTor` to False/0.  
 3. No more, enjoy.  
-# Never touch settings
+# Never-touch settings
 There are settings that changing them will lead to a dead end, no bots.  
 Here they are:  
 1. version: This little tiny one will cause the bot to connect with a version the CPanel does not have! So the CPanel sends the bot an update! The bot updates itself as the CPanel says, and if the CPanel update executable is the same as the one running, the bot will keep updating forever. [Check CPanel version file updating](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#version-file)  
 2. botid: This one is the **unique ID** of each bot, if you set it and compile the bot, all bots will have the same ID. What's next? No more than **ONE** bot.  
 3. torProxy: This variable is pointing the **polipo** http proxy port. If changed, the bot might not connect to the C&C server, even if the [TOR files](https://github.com/almapro/AlMA.PRO.SPY/wiki/CPanel-Setup#tor-files) are downloaded and fully functional!  
+4. OfflineMode: This is used by the bot to switch between offline mode (**Brutal Kangaroo**) and the online normal mode.  
 # Note:
 Any other setting is used somewhere in the `code`, tampering with anyone will cause an immediate crash.
