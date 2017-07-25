@@ -1,6 +1,6 @@
 TCP connections are `three` types in this bot, [TCP Straight](https://github.com/almapro/AlMA.PRO.SPY/wiki/TCP-Connection#tcp-straight), [Be APSSH](https://github.com/almapro/AlMA.PRO.SPY/wiki/TCP-Connection#be-apssh) and [Be Shell](https://github.com/almapro/AlMA.PRO.SPY/wiki/TCP-Connection#be-shell).  
-To run any of the `three` types, you need to send it a command that will co-respond with the TCP connection functions defined in the `code`, and open you a TCP  connection.  
-There are `two` main commands to do this, **rtcp** and **btcp**.  
+To run any of the `three` types, you need to send it a command that will co-respond with the TCP connection functions defined in the `code`, and opens you a TCP  connection.  
+There are `two` main commands to do this, [**rtcp**](https://github.com/almapro/AlMA.PRO.SPY/wiki/functions#rtcp) and [**btcp**](https://github.com/almapro/AlMA.PRO.SPY/wiki/functions#btcp).  
 # TCP Straight
 This TCP Connection is made for TCP file transfer and TCP services cracking.  
 # Be APSSH
